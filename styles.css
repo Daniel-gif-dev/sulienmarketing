@@ -1,0 +1,62 @@
+:root{--paper:#EFE6D2;--ink:#1B130C;--brown:#4A321F;--gold:#A9843F;--rule:#4a321f33}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 1.05rem/1.65 "Instrument Sans",system-ui,sans-serif}
+a{color:inherit}
+h1,h2,h3,blockquote,.mark,th b,.clock b,.promise p{font-family:Fraunces,Georgia,serif;font-weight:350;line-height:1.05}
+h1{font-size:clamp(3rem,8.5vw,8rem);letter-spacing:-.035em}
+h1 i{color:var(--gold)}
+h2{font-size:clamp(2rem,4vw,3.4rem);letter-spacing:-.02em}
+h3{font-size:1.7rem}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding:1.3rem 6vw}
+header{position:sticky;top:0;background:var(--paper);border-bottom:1px solid var(--rule);z-index:2}
+.mark{font-size:1.5rem;text-decoration:none}
+nav{display:flex;gap:2rem;align-items:center}nav a:not(.btn){text-decoration:none}
+.btn{display:inline-block;background:var(--ink);color:var(--paper);border:0;padding:.85rem 1.4rem;font:600 .95rem "Instrument Sans",sans-serif;text-decoration:none;cursor:pointer;transition:background .3s}
+.btn:hover{background:var(--brown)}
+.text{text-underline-offset:5px;text-decoration-color:var(--gold);margin-left:1rem}
+section{padding:11vh 6vw}
+.hero{display:grid;grid-template-columns:7fr 4fr;gap:4rem 6vw;align-items:end}
+.hero h1{grid-column:1/-1;max-width:11em}
+.lead p{font-size:1.3rem;max-width:34ch;margin-bottom:2rem}
+.clock{border-top:2px solid var(--ink)}
+.clock p{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--rule);padding:.8rem 0}
+.clock b{font-size:2.4rem;font-variant-numeric:tabular-nums}
+.clock small{display:block;margin-top:.8rem}
+.promise{background:var(--ink);color:var(--paper);display:grid;grid-template-columns:repeat(3,1fr);gap:4vw;padding-block:7vh}
+.promise p{font-size:clamp(1.4rem,2.3vw,2rem);border-top:1px solid var(--gold);padding-top:1rem}
+.split{display:grid;grid-template-columns:4fr 7fr;gap:6vw;align-items:start}
+ol{list-style:none;counter-reset:s}
+ol li{counter-increment:s;display:grid;grid-template-columns:3rem 1fr;border-top:1px solid var(--rule);padding:2rem 0}
+ol li::before{content:counter(s);grid-row:1/4;color:var(--gold);font:italic 2rem Fraunces,serif}
+ol li>*{grid-column:2}
+ol p{margin:.5rem 0;max-width:48ch}
+ol em{font-size:.9rem;color:var(--brown)}
+.pricing{background:#f7f1e4}
+.head{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:3rem}
+.switch button{background:none;border:1px solid var(--ink);padding:.5rem 1.2rem;font:600 .9rem "Instrument Sans";cursor:pointer;color:var(--ink)}
+.switch [aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.scroll{overflow-x:auto}
+table{width:100%;min-width:620px;border-collapse:collapse;text-align:left}
+th,td{padding:1.1rem 1rem;border-bottom:1px solid var(--rule);font-weight:400;vertical-align:bottom}
+thead th{font-weight:600}
+th b{display:block;font-size:2.6rem;margin-top:.5rem}
+.pick{background:#a9843f26}
+.note{margin-top:2rem;max-width:70ch;font-size:.95rem}
+details{border-top:1px solid var(--rule);padding:1.3rem 0}
+summary{cursor:pointer;font:350 1.4rem Fraunces,serif}
+details p{margin-top:.8rem;max-width:58ch}
+.founder{background:var(--brown);color:var(--paper);text-align:center}
+.founder img{width:130px;height:130px;object-fit:cover;border-radius:50%;margin-bottom:2rem}
+blockquote{font-size:clamp(1.8rem,3.6vw,3rem);font-style:italic;max-width:22em;margin:0 auto 2rem}
+form{display:grid;gap:1.4rem}
+label{display:grid;gap:.3rem;font-weight:600;font-size:.9rem}
+input,textarea{font:inherit;background:none;border:0;border-bottom:1px solid var(--ink);padding:.6rem 0;color:var(--ink)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+form .btn{justify-self:start}
+footer{background:var(--ink);color:var(--paper);justify-content:flex-start;gap:2rem}
+.plain{padding:10vh 6vw;max-width:760px}.plain p{margin-top:1.5rem}
+.js .rise{opacity:0;transform:translateY(24px);transition:opacity .9s,transform .9s}
+.js .rise.in{opacity:1;transform:none}
+@media(max-width:800px){nav a:not(.btn){display:none}.hero,.split,.promise{grid-template-columns:1fr}.mark{font-size:1.2rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rise{opacity:1;transform:none;transition:none}}
