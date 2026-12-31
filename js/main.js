@@ -16,8 +16,8 @@ document.getElementById('enquiry').addEventListener('submit', event => {
   event.preventDefault();
   const f = new FormData(event.target);
   const body = `Name: ${f.get('name')}\nBusiness: ${f.get('business')}\nPage: ${f.get('link')}\n\n${f.get('need')}`;
-  location.href = `mailto:airen@sulienmarketing.com.ng?subject=${encodeURIComponent('Enquiry from ' + f.get('business'))}&body=${encodeURIComponent(body)}`;
-  document.getElementById('status').textContent = 'If your email app did not open, write to airen@sulienmarketing.com.ng.';
+  location.href = `mailto:hello@sulienmarketing.com.ng?subject=${encodeURIComponent('Enquiry from ' + f.get('business'))}&body=${encodeURIComponent(body)}`;
+  document.getElementById('status').textContent = 'If your email app did not open, write to hello@sulienmarketing.com.ng.';
 });
 
 if ('IntersectionObserver' in window) {
